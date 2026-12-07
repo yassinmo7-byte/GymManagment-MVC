@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\migrations\\20261207021534_intialsatate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:migrations\\20261207021534_intialsatate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\configurations\\trainerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:configurations\\trainerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\entities\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:entities\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\configurations\\membershipconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:configurations\\membershipconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\entities\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:entities\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\entities\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:entities\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\configurations\\sessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:configurations\\sessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\configurations\\planconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:configurations\\planconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\configurations\\memberconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:configurations\\memberconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\configurations\\gymuserconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:configurations\\gymuserconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\mvc gym-web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:mvc gym-web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\contexts\\gymdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:contexts\\gymdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\entities\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:entities\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|c:\\users\\mega store\\source\\repos\\mvc gym-web\\entities\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B328DB27-7163-83E0-8665-0B25F8226C00}|MVC GYM-WEB.csproj|solutionrelative:entities\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261207021534_intialSatate.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Migrations\\20261207021534_intialSatate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261207021534_intialSatate.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Migrations\\20261207021534_intialSatate.cs",
+              "RelativeToolTip": "Migrations\\20261207021534_intialSatate.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwK8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T02:15:35.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MemberShipConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\MemberShipConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\MemberShipConfiguration.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\MemberShipConfiguration.cs",
+              "RelativeToolTip": "Configurations\\MemberShipConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T02:09:54.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Entities\\Member.cs",
+              "RelativeDocumentMoniker": "Entities\\Member.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Entities\\Member.cs",
+              "RelativeToolTip": "Entities\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T00:56:06.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainerConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\TrainerConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\TrainerConfiguration.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\TrainerConfiguration.cs",
+              "RelativeToolTip": "Configurations\\TrainerConfiguration.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T01:44:19.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Plan.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Entities\\Plan.cs",
+              "RelativeDocumentMoniker": "Entities\\Plan.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Entities\\Plan.cs",
+              "RelativeToolTip": "Entities\\Plan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T00:54:42.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Entities\\Trainer.cs",
+              "RelativeDocumentMoniker": "Entities\\Trainer.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Entities\\Trainer.cs",
+              "RelativeToolTip": "Entities\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T00:37:57.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SessionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\SessionConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\SessionConfiguration.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\SessionConfiguration.cs",
+              "RelativeToolTip": "Configurations\\SessionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T01:58:50.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlanConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\PlanConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\PlanConfiguration.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\PlanConfiguration.cs",
+              "RelativeToolTip": "Configurations\\PlanConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T01:51:06.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MemberConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\MemberConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\MemberConfiguration.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\MemberConfiguration.cs",
+              "RelativeToolTip": "Configurations\\MemberConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T01:26:36.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GymUserConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\GymUserConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\GymUserConfiguration.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Configurations\\GymUserConfiguration.cs",
+              "RelativeToolTip": "Configurations\\GymUserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T01:23:25.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GymDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Contexts\\GymDbContext.cs",
+              "RelativeDocumentMoniker": "Contexts\\GymDbContext.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Contexts\\GymDbContext.cs",
+              "RelativeToolTip": "Contexts\\GymDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T01:01:50.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MVC GYM-WEB.csproj",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\MVC GYM-WEB.csproj",
+              "RelativeDocumentMoniker": "MVC GYM-WEB.csproj",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\MVC GYM-WEB.csproj",
+              "RelativeToolTip": "MVC GYM-WEB.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-07T01:00:07.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MemberShip.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Entities\\MemberShip.cs",
+              "RelativeDocumentMoniker": "Entities\\MemberShip.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Entities\\MemberShip.cs",
+              "RelativeToolTip": "Entities\\MemberShip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T00:45:39.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Entities\\Session.cs",
+              "RelativeDocumentMoniker": "Entities\\Session.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Entities\\Session.cs",
+              "RelativeToolTip": "Entities\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T00:42:50.452Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
