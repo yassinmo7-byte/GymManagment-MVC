@@ -1,12 +1,4 @@
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\appsettings.Development.json
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\appsettings.json
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.staticwebassets.runtime.json
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.staticwebassets.endpoints.json
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.exe
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.deps.json
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.runtimeconfig.json
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.dll
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.pdb
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.csproj.AssemblyReference.cache
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\rpswa.dswa.cache.json
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.AssemblyInfoInputs.cache
@@ -15,15 +7,15 @@ C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.cspro
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.RazorAssemblyInfo.cache
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.RazorAssemblyInfo.cs
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.sourcelink.json
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\scopedcss\bundle\MVC GYM-WEB.styles.css
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\scopedcss\projectbundle\MVC GYM-WEB.bundle.scp.css
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\wfk27u6fea-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\es4sqgu4yc-{0}-61n19gt1b8-61n19gt1b8.gz
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\5zvwpqzpnl-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\5lz9mho17s-{0}-nswed3g6lk-nswed3g6lk.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\kkogcp9p4o-{0}-bqjiyaj88i-bqjiyaj88i.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\01u5ibm0be-{0}-c2jlpeoesf-c2jlpeoesf.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\n28gmkgjpx-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -85,17 +77,18 @@ C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\rwy54e
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\2bpracm940-{0}-mlv21k5csn-mlv21k5csn.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\c2b10bg3cq-{0}-7ank0x187b-7ank0x187b.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\6rhiyfkhgx-{0}-7ank0x187b-7ank0x187b.gz
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.build.json
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.build.json.cache
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.development.json
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.build.endpoints.json
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\swae.build.ex.cache
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.dll
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\refint\MVC GYM-WEB.dll
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.pdb
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.genruntimeconfig.cache
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\ref\MVC GYM-WEB.dll
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\appsettings.json
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.staticwebassets.runtime.json
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.staticwebassets.endpoints.json
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.exe
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.deps.json
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.runtimeconfig.json
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.dll
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\MVC GYM-WEB.pdb
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\Azure.Core.dll
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\Azure.Identity.dll
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\Humanizer.dll
@@ -230,5 +223,12 @@ C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\runtimes\win-arm6
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.csproj.AssemblyReference.cache
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-.11681B36.Up2Date
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.genruntimeconfig.cache
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\ref\MVC GYM-WEB.dll
