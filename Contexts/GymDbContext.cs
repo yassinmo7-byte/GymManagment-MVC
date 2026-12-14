@@ -9,11 +9,8 @@ namespace MVC_GYM_WEB.Contexts
 
 
 
-
-        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        {
-            optionsBuilder.UseSqlServer("Server=.;Database=GymManagmentDB;Trusted_Connection=True;TrustServerCertificate=True;");
-        }
+        public GymDbContext(DbContextOptions<GymDbContext> options) : base(options) { }
+        
 
 
 
