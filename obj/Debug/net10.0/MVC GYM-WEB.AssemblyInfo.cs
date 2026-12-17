@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MVC GYM-WEB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20177fcf682f2119aa5540789e73c7995403e768")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad6d76bfacc08f0e83a24dee026f4b7f9809434c")]
 [assembly: System.Reflection.AssemblyProductAttribute("MVC GYM-WEB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MVC GYM-WEB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
