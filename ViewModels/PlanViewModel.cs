@@ -2,8 +2,10 @@
 
 namespace MVC_GYM_WEB.ViewModels
 {
-    public class EditPlanViewModel
+    public class PlanViewModel
     {
+        public int Id { get; set; }
+
         public string PlanName { get; set; }
 
         [Required(ErrorMessage = "Description is required !")]
@@ -19,5 +21,7 @@ namespace MVC_GYM_WEB.ViewModels
         [Range(0.01, 10000, ErrorMessage = "Price Must Be Greater Than 0")]
         [Display(Name = "Price (EGP)")]
         public decimal Price { get; set; }
+
+        public bool IsActive { get; set; }
     }
 }

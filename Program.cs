@@ -1,8 +1,11 @@
 
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using MVC_GYM_WEB.Contexts;
+using MVC_GYM_WEB.IServices;
 using MVC_GYM_WEB.Repositories.Classes;
 using MVC_GYM_WEB.Repositories.Interfaces;
+using MVC_GYM_WEB.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -11,6 +14,14 @@ builder.Services.AddControllersWithViews();
 
 builder.Services.AddScoped<IPlanRepository, PlanRepository>();
 builder.Services.AddScoped<IMemberShipRepository, MemberShipRepository>();
+builder.Services.AddScoped<IPlanService, PlanService>();
+
+//Auto Check the ForgeryToken
+builder.Services.AddControllersWithViews(o =>
+{
+
+    o.Filters.Add(new AutoValidateAntiforgeryTokenAttribute());
+});
 
 builder.Services.AddDbContext<GymDbContext>(options =>
 {
