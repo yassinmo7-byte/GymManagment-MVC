@@ -58,8 +58,7 @@
               "RelativeToolTip": "Views\\Member\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-22T01:18:10.088Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-22T01:18:10.088Z"
             },
             {
               "$type": "Document",
@@ -71,8 +70,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T00:46:41.626Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-22T00:46:41.626Z"
             },
             {
               "$type": "Document",
@@ -84,8 +82,7 @@
               "RelativeToolTip": "Views\\Member\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-22T00:41:01.502Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-22T00:41:01.502Z"
             },
             {
               "$type": "Document",
@@ -97,8 +94,7 @@
               "RelativeToolTip": "Controllers\\MemberController.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAA1wBkAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T00:27:28.088Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-22T00:27:28.088Z"
             },
             {
               "$type": "Document",
@@ -110,8 +106,7 @@
               "RelativeToolTip": "Repositories\\Interfaces\\IMemberRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T22:50:04.04Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-21T22:50:04.04Z"
             },
             {
               "$type": "Document",
@@ -121,7 +116,7 @@
               "RelativeDocumentMoniker": "Services\\MemberService.cs",
               "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\MVC GYM-WEB\\Services\\MemberService.cs",
               "RelativeToolTip": "Services\\MemberService.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAWwEQAAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T23:27:45.126Z",
               "EditorCaption": ""
@@ -136,8 +131,7 @@
               "RelativeToolTip": "ViewModels\\MemberViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T23:15:34.79Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-21T23:15:34.79Z"
             },
             {
               "$type": "Document",

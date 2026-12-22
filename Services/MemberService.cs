@@ -56,6 +56,7 @@ namespace MVC_GYM_WEB.Services
                 Photo = member.Photo,
                 Phone = member.Phone,
                 Email = member.Email,
+                Gender= member.Gender.ToString(),
                 DateOfBirth = member.DateOfBirth.ToShortDateString(),
                 Address = $"{member.Address.BuildingNumber} - {member.Address.Street} - {member.Address.City}",
                 PlanName = member.MemberSubscriptions.FirstOrDefault()?.Plan?.Name,
