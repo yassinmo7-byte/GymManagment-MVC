@@ -20,6 +20,8 @@ public class Memebershipconfiguration : IEntityTypeConfiguration<MemberShip>
                 .OnDelete(DeleteBehavior.Restrict);
 
 
+            builder.Ignore(x => x.Status);
+
 
         }
     }

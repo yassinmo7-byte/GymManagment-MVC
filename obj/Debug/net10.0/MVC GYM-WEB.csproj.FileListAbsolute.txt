@@ -64,7 +64,6 @@ C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\v0ngpi
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\pmp4m87jpt-{0}-4v8eqarkd7-4v8eqarkd7.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\tqbzxig37g-{0}-356vix0kms-356vix0kms.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\cx7cua3b8b-{0}-83jwlth58m-83jwlth58m.gz
-C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\a3xvc37sj3-{0}-mrlpezrjn3-mrlpezrjn3.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\058r8dt1c6-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\64xdw3xyc0-{0}-ag7o75518u-ag7o75518u.gz
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\ih6x85sxeu-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
@@ -232,3 +231,4 @@ C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\staticwebassets.u
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-.11681B36.Up2Date
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.genruntimeconfig.cache
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\ref\MVC GYM-WEB.dll
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\a3xvc37sj3-{0}-7536owpxfb-7536owpxfb.gz

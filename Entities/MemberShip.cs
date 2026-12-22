@@ -13,5 +13,8 @@
         public int MemberId { get; set; }
         public Member Member { get; set; }
 
+
+        public string Status => StartDate <= DateTime.UtcNow ? "Active" : "Upcoming";
+
     }
 }

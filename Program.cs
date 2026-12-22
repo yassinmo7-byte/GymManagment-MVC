@@ -7,6 +7,7 @@ using MVC_GYM_WEB.Repositories.Classes;
 using MVC_GYM_WEB.Repositories.Interfaces;
 using MVC_GYM_WEB.Services;
 
+
 var builder = WebApplication.CreateBuilder(args);
 
 // 1. Register Services
@@ -15,6 +16,8 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddScoped<IPlanRepository, PlanRepository>();
 builder.Services.AddScoped<IMemberShipRepository, MemberShipRepository>();
 builder.Services.AddScoped<IPlanService, PlanService>();
+builder.Services.AddScoped<IMemberService, MemberService>();
+ builder.Services.AddScoped<IMemberRepository, MemberRepository>();
 
 //Auto Check the ForgeryToken
 builder.Services.AddControllersWithViews(o =>
