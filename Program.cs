@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using MVC_GYM_WEB.Contexts;
 using MVC_GYM_WEB.IServices;
+using MVC_GYM_WEB.Profiles;
 using MVC_GYM_WEB.Repositories.Classes;
 using MVC_GYM_WEB.Repositories.Interfaces;
 using MVC_GYM_WEB.Services;
@@ -17,7 +18,10 @@ builder.Services.AddScoped<IPlanRepository, PlanRepository>();
 builder.Services.AddScoped<IMemberShipRepository, MemberShipRepository>();
 builder.Services.AddScoped<IPlanService, PlanService>();
 builder.Services.AddScoped<IMemberService, MemberService>();
- builder.Services.AddScoped<IMemberRepository, MemberRepository>();
+builder.Services.AddScoped<IMemberRepository, MemberRepository>();
+
+
+builder.Services.AddAutoMapper(cfg => cfg.AddProfile(new MappingProfile()));
 
 //Auto Check the ForgeryToken
 builder.Services.AddControllersWithViews(o =>
@@ -31,6 +35,12 @@ builder.Services.AddDbContext<GymDbContext>(options =>
     options.UseSqlServer(
         builder.Configuration.GetConnectionString("DefaultConnection"));
 });
+
+
+
+
+
+
 
 // 2. Build Application
 var app = builder.Build();

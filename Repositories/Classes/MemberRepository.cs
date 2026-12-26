@@ -2,6 +2,7 @@
 using MVC_GYM_WEB.Contexts;
 using MVC_GYM_WEB.Entities;
 using MVC_GYM_WEB.Repositories.Interfaces;
+using System.Linq.Expressions;
 
 namespace MVC_GYM_WEB.Repositories.Classes
 {
@@ -16,6 +17,9 @@ namespace MVC_GYM_WEB.Repositories.Classes
             
             _dbContext= dbContext;
         }
+
+
+
         public async Task<IEnumerable<Member>> GetAllAsync(CancellationToken cancellation = default)
         {
             var member= await _dbContext.Members.AsNoTracking().ToListAsync(cancellation);
@@ -33,6 +37,53 @@ namespace MVC_GYM_WEB.Repositories.Classes
 
             return memberWithPlanDetails;
                 
+
+        }
+
+
+        public async Task<bool> AnyAsync(Expression<Func<Member, bool>> predicate, CancellationToken cancellation)
+        => await _dbContext.Members.AnyAsync(predicate, cancellation);
+
+
+        public async Task<int> AddAsync(Member member, CancellationToken cancellation)
+        {
+            try
+            {
+                await _dbContext.Members.AddAsync(member, cancellation);
+                return await _dbContext.SaveChangesAsync(cancellation);
+            }
+            catch (DbUpdateException ex)
+            {
+                Console.WriteLine(ex);
+                return 0;
+            }
+        }
+
+
+        public async Task<Member?> FirstOrDefaultAsync(Expression<Func<Member,bool>> predicate ,bool tracking = false , CancellationToken cancellation = default)
+        {
+
+            return await (tracking ? _dbContext.Members.FirstOrDefaultAsync(predicate, cancellation) : _dbContext.Members.AsNoTracking().FirstOrDefaultAsync(predicate, cancellation));
+
+
+        }
+
+        public async Task<int> UpdateAsync(CancellationToken cancellation)
+        {
+
+            try
+            {
+
+                return await _dbContext.SaveChangesAsync(cancellation);
+
+            }
+            catch (DbUpdateException ex) {
+
+
+
+                Console.WriteLine(ex);
+                return 0;
+            }
 
         }
     }

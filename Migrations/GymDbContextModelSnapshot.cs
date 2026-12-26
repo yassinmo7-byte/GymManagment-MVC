@@ -37,8 +37,8 @@ namespace MVC_GYM_WEB.Migrations
                         .HasColumnName("JoinDate")
                         .HasDefaultValueSql("GETDATE()");
 
-                    b.Property<DateTime>("DateOfBirth")
-                        .HasColumnType("datetime2");
+                    b.Property<DateOnly>("DateOfBirth")
+                        .HasColumnType("date");
 
                     b.Property<string>("Email")
                         .IsRequired()
@@ -86,9 +86,9 @@ namespace MVC_GYM_WEB.Migrations
 
                     b.ToTable("Members", t =>
                         {
-                            t.HasCheckConstraint("Ch-Email", "[Email] Like '_%@_%.'");
+                            t.HasCheckConstraint("Ch-Email", "[Email] LIKE '_%@_%._%'");
 
-                            t.HasCheckConstraint("Ch-Phone", "[Phone] Like '01[0125][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]'");
+                            t.HasCheckConstraint("Ch-Phone", "[Phone] LIKE '01[0125][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]'");
                         });
                 });
 
@@ -227,8 +227,8 @@ namespace MVC_GYM_WEB.Migrations
                         .HasColumnType("datetime2")
                         .HasDefaultValueSql("GETDATE()");
 
-                    b.Property<DateTime>("DateOfBirth")
-                        .HasColumnType("datetime2");
+                    b.Property<DateOnly>("DateOfBirth")
+                        .HasColumnType("date");
 
                     b.Property<string>("Email")
                         .IsRequired()
@@ -281,10 +281,10 @@ namespace MVC_GYM_WEB.Migrations
 
                     b.ToTable("Trainers", t =>
                         {
-                            t.HasCheckConstraint("Ch-Email", "[Email] Like '_%@_%.'")
+                            t.HasCheckConstraint("Ch-Email", "[Email] LIKE '_%@_%._%'")
                                 .HasName("Ch-Email1");
 
-                            t.HasCheckConstraint("Ch-Phone", "[Phone] Like '01[0125][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]'")
+                            t.HasCheckConstraint("Ch-Phone", "[Phone] LIKE '01[0125][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]'")
                                 .HasName("Ch-Phone1");
                         });
                 });

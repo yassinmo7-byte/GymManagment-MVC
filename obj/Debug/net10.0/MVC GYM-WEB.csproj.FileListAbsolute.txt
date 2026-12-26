@@ -232,3 +232,4 @@ C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-.11681B36
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\MVC GYM-WEB.genruntimeconfig.cache
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\ref\MVC GYM-WEB.dll
 C:\Users\Mega Store\source\repos\MVC GYM-WEB\obj\Debug\net10.0\compressed\a3xvc37sj3-{0}-7536owpxfb-7536owpxfb.gz
+C:\Users\Mega Store\source\repos\MVC GYM-WEB\bin\Debug\net10.0\AutoMapper.dll

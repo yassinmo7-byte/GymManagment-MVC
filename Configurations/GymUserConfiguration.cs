@@ -28,17 +28,12 @@ namespace MVC_GYM_WEB.Configurations
 
             builder.ComplexProperty(x => x.Address);
 
+            builder.ToTable(t =>
+            {
+                t.HasCheckConstraint("Ch-Email", "[Email] LIKE '_%@_%._%'");
+                t.HasCheckConstraint("Ch-Phone", "[Phone] LIKE '01[0125][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]'");
+            });
 
-            builder.ToTable(t => {
-
-                t.HasCheckConstraint("Ch-Email", "[Email] Like '_%@_%.'");
-                t.HasCheckConstraint("Ch-Phone", "[Phone] Like '01[0125][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]'");
-                }
-
-
-                ); 
-
-            
         }
     }
 }

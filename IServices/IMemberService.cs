@@ -8,6 +8,12 @@ namespace MVC_GYM_WEB.IServices
         public Task<MemberDetailsViewModel?> GetMemberDetailsWithPlanAsync(int id , CancellationToken cancellation = default );
 
 
+        public Task<bool> CreateAsync(CreateMemberViewModel model, CancellationToken cancellationToken );
+        public Task<UpdateMemberViewModel> GetToUpdate(int id, CancellationToken cancellation);
+
+
+        Task<bool> UpdateMemberAsync (int id , UpdateMemberViewModel model, CancellationToken cancellationToken );
+
 
 
     }

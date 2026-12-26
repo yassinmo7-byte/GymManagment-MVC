@@ -11,7 +11,7 @@ namespace MVC_GYM_WEB.Entities
 
         public Gender Gender { get; set; }
 
-        public DateTime DateOfBirth {  get; set; }= default!;
+        public DateOnly DateOfBirth {  get; set; }= default!;
 
         public Address Address { get; set; } = default!;
 
