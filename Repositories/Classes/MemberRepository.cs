@@ -68,24 +68,31 @@ namespace MVC_GYM_WEB.Repositories.Classes
 
         }
 
-        public async Task<int> UpdateAsync(CancellationToken cancellation)
-        {
 
+        public async Task<int> UpdateAsync(CancellationToken cancellation = default)
+        {
+            return await SaveAsync(cancellation);
+        }
+
+        public async Task<int> DeleteAsync(Member member, CancellationToken cancellation = default)
+        {
+            _dbContext.Members.Remove(member);
+            return await SaveAsync(cancellation);
+        }
+
+        private async Task<int> SaveAsync(CancellationToken cancellation)
+        {
             try
             {
-
                 return await _dbContext.SaveChangesAsync(cancellation);
-
             }
-            catch (DbUpdateException ex) {
-
-
-
+            catch (DbUpdateException ex)
+            {
                 Console.WriteLine(ex);
                 return 0;
             }
-
         }
+
     }
 
 }

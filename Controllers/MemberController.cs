@@ -126,5 +126,64 @@ namespace MVC_GYM_WEB.Controllers
 
 
 
+        [HttpGet]
+
+        public async Task<IActionResult> Delete(int id, CancellationToken cancellation) { 
+        
+         var member = await _memberService.GetMemberDetailsWithPlanAsync(id, cancellation);
+
+            if (member is null)
+            {
+
+                TempData["ErrorMessage"] = "Member Not Found ";
+
+
+                return RedirectToAction(nameof(Index));
+
+            }
+
+
+            return View(member);
+
+
+        }
+
+
+        [HttpPost]
+        [ActionName("Delete")]
+        public async Task<IActionResult> DeleteConfirm([FromRoute]int id, CancellationToken cancellation)
+        {
+
+
+            if (id <=0 )
+            {
+                TempData["ErrorMessage"] = "MemberId is InValid ";
+
+
+                return RedirectToAction(nameof(Index));
+
+
+            }
+
+            var result = await _memberService.RemoveMemberAsync(id, cancellation);
+
+            if (result)
+            {
+                TempData["SuccessMessage"] = "Member Deleted Successufully";
+                return RedirectToAction(nameof(Index));
+
+            }
+            else
+            {
+                TempData["ErrorMessage"] = "Member Was Failed to Deleted ";
+                return RedirectToAction(nameof(Index));
+
+
+
+            }
+
+        }
+
+
     }
 }

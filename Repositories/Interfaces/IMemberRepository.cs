@@ -16,5 +16,8 @@ namespace MVC_GYM_WEB.Repositories.Interfaces
 
 
         public Task<int> UpdateAsync(CancellationToken cancellation);
+
+
+        public Task<int> DeleteAsync (Member member,CancellationToken cancellation);
     }
 }

@@ -11,11 +11,13 @@ namespace MVC_GYM_WEB.Services
 
         private readonly IMemberRepository _memberRepository;
         private readonly IMapper _mapper;
+        private readonly IMemberShipRepository _memberShipRepository;
 
-        public MemberService(IMemberRepository memberRepository,IMapper mapper)
+        public MemberService(IMemberRepository memberRepository,IMapper mapper,IMemberShipRepository memberShipRepository)
         {
             _memberRepository = memberRepository;
             _mapper = mapper;
+            _memberShipRepository = memberShipRepository;
         }
 
        
@@ -161,6 +163,25 @@ namespace MVC_GYM_WEB.Services
 
            return await _memberRepository.UpdateAsync(cancellation)>0;
 
+        }
+
+        public async Task<bool> RemoveMemberAsync(int id, CancellationToken cancellation)
+        {
+           
+            //Check Active MemberShip
+
+            var hasActiveMemberShip= await _memberShipRepository.AnyAsync(m=> m.MemberId == id && m.EndDate < DateTime.Now, cancellation);
+
+            if (hasActiveMemberShip)
+               return false;
+            
+
+            //Remove
+
+
+            var member = await _memberRepository.FirstOrDefaultAsync(x=> x.Id  == id,true, cancellation);
+
+            return await _memberRepository.DeleteAsync(member, cancellation) > 0;
         }
     }
 }

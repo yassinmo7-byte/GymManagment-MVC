@@ -14,6 +14,8 @@ namespace MVC_GYM_WEB.IServices
 
         Task<bool> UpdateMemberAsync (int id , UpdateMemberViewModel model, CancellationToken cancellationToken );
 
+        Task<bool> RemoveMemberAsync (int id , CancellationToken cancellationToken );
+
 
 
     }
